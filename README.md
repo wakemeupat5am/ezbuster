@@ -19,7 +19,7 @@ A simple and fast directory brute-forcing tool for web servers.
 ```bash
 git clone https://github.com/wakemeupat5am/ezbuster.git
 cd ezbuster
-pip install requests
+pip install requirements.txt
 ```
 
 ---
