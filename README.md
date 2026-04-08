@@ -27,7 +27,7 @@ pip install requests
 ## 📌 Usage
 
 ```bash
-python3 dirbuster.py -t http://example.com -w wordlist.txt -i 20
+python3 main.py -t http://example.com -w wordlist.txt -i 20
 ```
 
 ### Arguments:
